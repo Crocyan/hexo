@@ -46,7 +46,7 @@ jobs:
         hexo clean
         hexo generate
         hexo douban
-        gulp pwa
+        npm run pwa
 
     - name: 检查提交信息并提取版本号
       id: extract_tag

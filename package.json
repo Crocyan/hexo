@@ -1,11 +1,12 @@
 {
   "name": "crocyan-hexo",
-  "version": "5.7.3.0",
+  "version": "5.7.3.1",
   "private": true,
   "scripts": {
     "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
+    "pwa": "gulp pwa",
     "server": "hexo server"
   },
   "hexo": {
