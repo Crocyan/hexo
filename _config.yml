@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: WayneのBlog
+title: CrocyanのBlog
 subtitle:
 description: 都将万事&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;付与千钟
-keywords: Wayne,WayneのBlog,blog
-author: Wayne
+keywords: Crocyan,CrocyanのBlog,blog
+author: Crocyan
 language: zh-CN
 timezone: Asia/Shanghai
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
-url: https://Waynenet.github.io
+url: https://Crocyan.github.io
 root: /
 
 permalink: article/:abbrlink.html # post为自定义前缀
@@ -83,7 +83,7 @@ theme: butterfly
 ## Docs: https://hexo.io/docs/deployment.html
 deploy:
   type: git
-  repository: git@github.com:Waynenet/Waynenet.github.io.git
+  repository: git@github.com:Crocyan/Crocyan.github.io.git
   branch: main
 
 douban:
@@ -127,7 +127,7 @@ douban:
 githubcalendar:
   enable: true
   enable_page: /
-  user: Waynenet
+  user: Crocyan
   layout:
     type: id
     name: recent-posts

@@ -3,7 +3,7 @@ const workboxVersion = '7.3.0';
 importScripts(`https://storage.googleapis.com/workbox-cdn/releases/${workboxVersion}/workbox-sw.js`);
 
 workbox.core.setCacheNameDetails({
-    prefix: "wayne"
+    prefix: "crocyan"
 });
 
 workbox.core.skipWaiting();

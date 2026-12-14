@@ -10,11 +10,11 @@ top_img: https://gcore.jsdelivr.net/npm/wayne-img@latest/blog/imgs/sea-7252122_1
 ##  <font color="Pink">基本信息</font>
 
 ```PLAINTEXT
-Name：Wayne
-Blog：https://Waynenet.github.io/
+Name：Crocyan
+Blog：https://Crocyan.github.io/
 Homepage：https://home.3301.qzz.io/
 Navigation：https://nav.3301.qzz.io/
-Github：https://github.com/Waynenet/
+Github：https://github.com/Crocyan/
 Hobbies：个人主义者，闲散人士，编程小白，游戏菜鸟，影视迷，音乐狂，诗人，怪客。
 ```
 
@@ -23,10 +23,10 @@ Hobbies：个人主义者，闲散人士，编程小白，游戏菜鸟，影视�
 ##  <font color="Pink">联系方式</font>
 
 {% btns circle grid5 %}
-<a href='https://t.me/Wayne3301'>
+<a href='https://t.me/Crocyan'>
   <i class='fab fa-telegram'></i>
   <b>Telegram</b>
-  {% p green, @Wayne3301 %}
+  {% p green, @Crocyan %}
 </a>
 <a href='https://t.me/wayne_3301'>
   <i class='fab fa-telegram'></i>
@@ -87,7 +87,7 @@ Hobbies：个人主义者，闲散人士，编程小白，游戏菜鸟，影视�
 
 ### <font color="Pink">关于</font>
 
-- 我们的网站名称是WayneのBlog，以下域名为WayneのBlog正在使用的域名：blog.kong.pub，当您访问这些域名时均表明您已接受本隐私政策。
+- 我们的网站名称是CrocyanのBlog，当您访问网站时，表明您已接受本隐私政策。
 
 ### <font color="Pink">评论</font>
 
@@ -109,7 +109,7 @@ Hobbies：个人主义者，闲散人士，编程小白，游戏菜鸟，影视�
 
 - 由数据统计服务商收集：IP地址、浏览器名称、浏览器版本、使用的设备特征码、设备分辨率、访问本网站的开始时间和离开网站的时间、您在网站的鼠标点击或触摸滑动痕迹以及其他，具体请参见 [百度统计](https://tongji.baidu.com/web/help/article?id=330&type=0) 和 [Google Analytics](https://policies.google.com/privacy?hl=zh-CN) 隐私政策。
 
-- 由WayneのBlog收集的信息：IP地址、您在本网站提交的内容(包括评论、表情、邮件地址、昵称、网址或其他)。
+- 由CrocyanのBlog收集的信息：IP地址、您在本网站提交的内容(包括评论、表情、邮件地址、昵称、网址或其他)。
 
 ### <font color="Pink">我们与谁共享您的信息</font>
 

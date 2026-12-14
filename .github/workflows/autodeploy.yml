@@ -92,12 +92,12 @@ jobs:
  
     - name: 部署
       run: |
-        git clone "https://Waynenet:${{ secrets.HEXO }}@github.com/Waynenet/Waynenet.github.io.git" deploy_repo
+        git clone "https://Crocyan:${{ secrets.HEXO }}@github.com/Crocyan/Crocyan.github.io.git" deploy_repo
         cd deploy_repo
         ls -A | grep -vE '^(\.git|\.github|README\.md)$' | xargs -r rm -rf
         cp -r ../public/. .
-        git config user.name 'Waynenet'
-        git config user.email '54445994+Waynenet@users.noreply.github.com'
+        git config user.name 'Crocyan'
+        git config user.email '54445994+Crocyan@users.noreply.github.com'
         git add -A
         if git diff-index --quiet HEAD --; then
           echo "没有文件变更，无需提交。"
@@ -112,7 +112,7 @@ jobs:
       uses: peter-evans/repository-dispatch@v3
       with:
         token: ${{ secrets.HEXO }}
-        repository: Waynenet/Waynenet.github.io
+        repository: Crocyan/Crocyan.github.io
         event-type: create-release-tag
         client-payload: >
           {

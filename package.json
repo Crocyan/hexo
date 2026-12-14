@@ -1,6 +1,6 @@
 {
-  "name": "wayne-hexo",
-  "version": "5.5.3.0",
+  "name": "crocyan-hexo",
+  "version": "5.7.3.0",
   "private": true,
   "scripts": {
     "build": "hexo generate",
@@ -9,12 +9,12 @@
     "server": "hexo server"
   },
   "hexo": {
-    "version": "8.1.1"
+    "version": "8.1.2"
   },
   "dependencies": {
     "@barry-flynn/hexo-github-calendar": "^1.0.4",
     "gulp": "^5.0.1",
-    "hexo": "^8.1.1",
+    "hexo": "^8.1.2",
     "hexo-abbrlink": "^2.2.1",
     "hexo-butterfly-envelope": "^1.0.15",
     "hexo-butterfly-tag-plugins-plus": "^1.0.18",
@@ -22,7 +22,7 @@
     "hexo-douban": "^2.3.6",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
-    "hexo-generator-feed": "^3.0.0",
+    "hexo-generator-feed": "^4.0.0",
     "hexo-generator-index": "^4.0.0",
     "hexo-generator-search": "^2.4.3",
     "hexo-generator-tag": "^2.0.0",
@@ -32,16 +32,16 @@
     "hexo-renderer-stylus": "^3.0.1",
     "hexo-server": "^3.0.0",
     "hexo-tag-aplayer": "^3.0.4",
-    "hexo-theme-butterfly": "^5.5.3",
+    "hexo-theme-butterfly": "^5.7.3",
     "hexo-theme-landscape": "^1.1.0",
     "hexo-wordcount": "^6.0.1",
-    "workbox-build": "^7.4.0"
+    "workbox-build": "^7.4.1"
   },
   "devDependencies": {
-    "glob": "^13.0.0",
+    "glob": "^15.0.3",
     "gulp-clean-css": "^4.3.0",
     "gulp-font-spider": "^0.3.6",
-    "gulp-html-minifier-terser": "^7.1.0",
+    "gulp-html-minifier-terser": "^8.0.0",
     "gulp-terser": "^2.1.0"
   }
 }
